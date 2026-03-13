@@ -1,1 +1,1 @@
-# Physichs guided Neural Network Inverse Design Pipeline
+# Physics guided Neural Network Inverse Design Pipeline
